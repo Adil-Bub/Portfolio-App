@@ -226,10 +226,10 @@ export default function Project() {
   const location = useLocation();
   const slug = projectSlugAliases[requestedSlug] || requestedSlug;
   const project = projects.find(item => item.slug === slug);
-  const title = project ? `${project.title} | Adil Bub` : 'Project not found | Adil Bub';
+  const title = project ? `${project.title} | Adil Ahmed` : 'Project not found | Adil Ahmed';
   const description = project
     ? project.summary
-    : 'The requested project could not be found. Explore the software engineering projects in Adil Bub’s portfolio.';
+    : 'The requested project could not be found. Explore the software engineering projects in Adil Ahmed’s portfolio.';
 
   useEffect(() => {
     document.title = title;
@@ -238,12 +238,12 @@ export default function Project() {
     updateMeta('meta[property="og:description"]', description);
 
     return () => {
-      document.title = 'Adil Bub | Software Engineer Portfolio';
+      document.title = 'Adil Ahmed | Software Engineer Portfolio';
       updateMeta(
         'meta[name="description"]',
-        'Software engineering portfolio of Adil Bub — selected projects, systems and experience.'
+        'Software engineering portfolio of Adil Ahmed — selected projects, systems and experience.'
       );
-      updateMeta('meta[property="og:title"]', 'Adil Bub | Software Engineer Portfolio');
+      updateMeta('meta[property="og:title"]', 'Adil Ahmed | Software Engineer Portfolio');
       updateMeta(
         'meta[property="og:description"]',
         'Selected software engineering projects, systems and experience.'
