@@ -5,6 +5,9 @@
 }
 
 .hero h1 em,h2 em,.project-hero h1 em {
+  font-family: 'Caveat Brush',cursive;
+  font-weight: 400;
+  letter-spacing: normal;
   font-style: normal;
   color: #756ba8;
 }

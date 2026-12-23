@@ -148,12 +148,12 @@ function AboutSection() {
           <p>I believe good engineering is as much about the decisions behind the code as the code itself. It's about building things that are dependable, thoughtfully designed and genuinely useful.</p>
           <div className="eyebrow skill-label">WHAT I ENJOY WORKING ON</div>
           <div className="skill-cloud">
-            <span>Backend engineering</span>
-            <span>Distributed systems</span>
-            <span>AI & agentic applications</span>
-            <span>Cloud infrastructure</span>
-            <span>Full-stack development</span>
-            <span>Performance & reliability</span>
+            <span>Backend Engineering</span>
+            <span>Distributed Systems</span>
+            <span>AI & Agentic Applications</span>
+            <span>Cloud Infrastructure</span>
+            <span>Full-Stack Development</span>
+            <span>Performance & Reliability</span>
           </div>
         </div>
       </div>
