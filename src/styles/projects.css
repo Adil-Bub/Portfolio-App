@@ -166,6 +166,7 @@
   align-items: center;
   gap: 0.75rem;
   margin-top: 1.75rem;
+  margin-bottom: 2rem;
 }
 
 .architecture-flow div {
@@ -187,6 +188,7 @@
   justify-items: center;
   gap: 0.875rem;
   margin-top: 1.75rem;
+  margin-bottom: 2rem;
   padding: 1.5rem;
   border: 1px solid var(--line);
   border-radius: 0.75rem;
@@ -499,6 +501,20 @@
 
   .case-content section {
     scroll-margin-top: 4rem;
+  }
+
+  .architecture-flow {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .architecture-flow div {
+    text-align: center;
+  }
+
+  .architecture-flow svg {
+    align-self: center;
+    transform: rotate(90deg);
   }
 
   .architecture-placeholder {
