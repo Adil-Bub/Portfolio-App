@@ -1,7 +1,7 @@
 import {LayoutDashboard} from 'lucide-react';
 
 export default {
-  slug: 'internal-initiatives-dashboard',
+  slug: 'initiatives-dashboard',
   number: '04',
   type: 'FULL-STACK DEVELOPMENT',
   title: 'Internal Initiatives & Performance Dashboard',
@@ -20,7 +20,7 @@ export default {
   icon: LayoutDashboard,
   accent: 'peach',
   year: '2024',
-  status: 'INTERNAL TOOL / PROTOTYPE',
+  status: 'INTERNAL TOOL',
   role: 'Full-Stack Developer',
 
   caseStudy: {

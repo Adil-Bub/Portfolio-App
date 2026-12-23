@@ -1,11 +1,11 @@
 import internalInitiativesDashboard from './internal-initiatives-dashboard.js';
 import generalLedgerPlatform from './general-ledger-platform.js';
-import microservicesEcosystem from './microservices-ecosystem.js';
+import agenticAiCustomerServicingPlatform from './agentic-ai-customer-servicing.js';
 import enterpriseSftpPlatform from './enterprise-sftp-platform.js';
 
 const projects = [
   generalLedgerPlatform,
-  microservicesEcosystem,
+  agenticAiCustomerServicingPlatform,
   enterpriseSftpPlatform,
   internalInitiativesDashboard
 ];

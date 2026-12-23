@@ -143,13 +143,17 @@ function AboutSection() {
         </div>
         <div className="about-copy">
           <p className="about-lede">I enjoy working on the systems people depend on — from backend services and integrations to tools that make everyday work better.</p>
-          <p>My experience spans enterprise software development, distributed messaging, microservices, cloud-native deployments and full-stack application work. This space is where I'll document the thinking, decisions and outcomes behind that work.</p>
+          <p>I'm a software engineer who enjoys understanding how things work beneath the surface, solving problems that aren't always straightforward, and turning complex requirements into reliable, practical solutions.</p>
+          <p>Over the years, I've worked across distributed systems, enterprise applications, cloud infrastructure and full-stack development. More recently, I've been exploring how AI and agentic systems can make software more capable and everyday workflows more intuitive.</p>
+          <p>I believe good engineering is as much about the decisions behind the code as the code itself. It's about building things that are dependable, thoughtfully designed and genuinely useful.</p>
+          <div className="eyebrow skill-label">WHAT I ENJOY WORKING ON</div>
           <div className="skill-cloud">
-            <span>Backend systems</span>
-            <span>Distributed architecture</span>
-            <span>Cloud & DevOps</span>
+            <span>Backend engineering</span>
+            <span>Distributed systems</span>
+            <span>AI & agentic applications</span>
+            <span>Cloud infrastructure</span>
             <span>Full-stack development</span>
-            <span>Reliability engineering</span>
+            <span>Performance & reliability</span>
           </div>
         </div>
       </div>

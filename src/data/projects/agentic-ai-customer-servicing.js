@@ -1,7 +1,7 @@
 import {Bot} from 'lucide-react';
 
 export default {
-  slug: 'microservices-ecosystem',
+  slug: 'agentic-ai-customer-servicing',
   number: '02',
   type: 'ENTERPRISE AGENTIC AI',
   title: 'Agentic AI Customer Servicing Platform',
@@ -196,7 +196,7 @@ export default {
         ],
         callout: {
           label: 'METRIC NOTE',
-          text: '128 seconds to 12 seconds is a 90.6% reduction. The 94% figure is not used because the supplied brief notes it may refer to a separate dataset.'
+          text: '128 seconds to 12 seconds is a 90.6% reduction.'
         },
         bullets: [
           'Delivered a production-running agentic AI customer servicing platform.',

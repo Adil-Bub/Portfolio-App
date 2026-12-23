@@ -1,7 +1,7 @@
 import {Cloud} from 'lucide-react';
 
 export default {
-  slug: 'platform-reliability',
+  slug: 'enterprise-sftp-platform',
   number: '03',
   type: 'BACKEND · PLATFORM ENGINEERING',
   title: 'Enterprise SFTP Platform Integration',
@@ -18,7 +18,7 @@ export default {
   ],
   icon: Cloud,
   accent: 'blue',
-  year: '2023 — PRESENT',
+  year: '2026',
   status: 'IN PRODUCTION',
   role: 'Backend & Infrastructure Engineering',
 

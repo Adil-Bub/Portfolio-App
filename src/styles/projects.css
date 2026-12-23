@@ -18,6 +18,30 @@
   padding-bottom: 7rem;
 }
 
+.project-not-found {
+  min-height: 55vh;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+}
+
+.project-not-found h1 {
+  margin: 1.25rem 0 0.75rem;
+  font: 600 3rem/1.15 Manrope,sans-serif;
+}
+
+.project-not-found p {
+  margin: 0 0 1.5rem;
+  color: var(--muted);
+  line-height: 1.7;
+}
+
+.project-not-found .back-link {
+  margin: 0;
+  color: var(--accent);
+}
+
 .back-link {
   display: inline-flex;
   align-items: center;
@@ -74,7 +98,7 @@
   padding-top: 5rem;
 }
 
-.case-layout aside {
+.case-layout .case-nav {
   display: flex;
   flex-direction: column;
   gap: 1.25rem;
@@ -90,12 +114,12 @@
   margin-bottom: 0.5rem;
 }
 
-.case-layout aside a {
+.case-layout .case-nav a {
   font-size: 1rem;
   color: var(--muted);
 }
 
-.case-layout aside a:hover {
+.case-layout .case-nav a:hover {
   color: var(--accent);
 }
 
@@ -450,9 +474,31 @@
     padding-top: 2.75rem;
   }
 
-  .case-layout aside {
-    position: static;
-    display: none;
+  .case-layout .case-nav {
+    position: sticky;
+    top: 0;
+    z-index: 4;
+    flex-direction: row;
+    gap: 1rem;
+    overflow-x: auto;
+    padding: 0.75rem 0;
+    background: var(--bg);
+    scrollbar-width: thin;
+  }
+
+  .case-layout .case-nav .aside-label {
+    flex: 0 0 auto;
+    margin: 0;
+  }
+
+  .case-layout .case-nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    font-size: 0.875rem;
+  }
+
+  .case-content section {
+    scroll-margin-top: 4rem;
   }
 
   .architecture-placeholder {

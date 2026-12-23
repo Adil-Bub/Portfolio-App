@@ -1,7 +1,18 @@
-import React from 'react';
+import React, {useEffect} from 'react';
 import {ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Zap} from 'lucide-react';
-import {Link, useParams} from 'react-router-dom';
+import {Link, Navigate, useLocation, useParams} from 'react-router-dom';
 import projects from '../data/projects/index.js';
+
+const projectSlugAliases = {
+  'microservices-ecosystem': 'agentic-ai-customer-servicing',
+  'platform-reliability': 'enterprise-sftp-platform',
+  'internal-initiatives-dashboard': 'initiatives-dashboard'
+};
+
+function updateMeta(selector, content) {
+  const element = document.querySelector(selector);
+  if (element) element.setAttribute('content', content);
+}
 
 function ProjectHero({project}) {
   const Icon = project.icon;
@@ -103,10 +114,10 @@ function CaseStudy({project}) {
 
     return (
       <div className="case-layout">
-        <aside>
+        <nav className="case-nav" aria-label="Case study sections">
           <span className="aside-label">ON THIS PAGE</span>
           {sections.map(section => <a key={section.id} href={`#${section.id}`}>{section.eyebrow.split(' / ')[1]}</a>)}
-        </aside>
+        </nav>
         <article className="case-content">
           {sections.map(section => (
             <section id={section.id} key={section.id}>
@@ -153,14 +164,14 @@ function CaseStudy({project}) {
 
   return (
     <div className="case-layout">
-      <aside>
+      <nav className="case-nav" aria-label="Case study sections">
         <span className="aside-label">ON THIS PAGE</span>
         <a href="#overview">Overview</a>
         <a href="#challenge">The challenge</a>
         <a href="#approach">Approach & architecture</a>
         <a href="#impact">Impact</a>
         <a href="#stack">Technology</a>
-      </aside>
+      </nav>
       <article className="case-content">
         <div className="case-note"><Zap size={17}/> This is a content placeholder. We'll replace it with your real project story and measurable achievements.</div>
         <section id="overview">
@@ -211,8 +222,49 @@ function CaseStudy({project}) {
 }
 
 export default function Project() {
-  const {slug} = useParams();
-  const project = projects.find(item => item.slug === slug) ?? projects[0];
+  const {slug: requestedSlug} = useParams();
+  const location = useLocation();
+  const slug = projectSlugAliases[requestedSlug] || requestedSlug;
+  const project = projects.find(item => item.slug === slug);
+  const title = project ? `${project.title} | Adil Bub` : 'Project not found | Adil Bub';
+  const description = project
+    ? project.summary
+    : 'The requested project could not be found. Explore the software engineering projects in Adil Bub’s portfolio.';
+
+  useEffect(() => {
+    document.title = title;
+    updateMeta('meta[name="description"]', description);
+    updateMeta('meta[property="og:title"]', title);
+    updateMeta('meta[property="og:description"]', description);
+
+    return () => {
+      document.title = 'Adil Bub | Software Engineer Portfolio';
+      updateMeta(
+        'meta[name="description"]',
+        'Software engineering portfolio of Adil Bub — selected projects, systems and experience.'
+      );
+      updateMeta('meta[property="og:title"]', 'Adil Bub | Software Engineer Portfolio');
+      updateMeta(
+        'meta[property="og:description"]',
+        'Selected software engineering projects, systems and experience.'
+      );
+    };
+  }, [description, location.pathname, title]);
+
+  if (projectSlugAliases[requestedSlug]) {
+    return <Navigate to={`/projects/${slug}`} replace/>;
+  }
+
+  if (!project) {
+    return (
+      <main className="project-page project-not-found wrap">
+        <div className="eyebrow">404 / PROJECT NOT FOUND</div>
+        <h1>That project isn’t here.</h1>
+        <p>The link may be outdated, or the project may have moved.</p>
+        <Link to="/" className="back-link"><ArrowLeft size={15}/> Back to portfolio</Link>
+      </main>
+    );
+  }
 
   return (
     <main className="project-page wrap">

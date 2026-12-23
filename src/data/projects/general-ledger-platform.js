@@ -22,7 +22,7 @@ export default {
 
   icon: Workflow,
   accent: 'lavender',
-  year: '2025 — 2026',
+  year: '2025',
   status: 'IN PRODUCTION',
 
   role: 'Primary Developer & Engineering Contributor',

@@ -16,7 +16,7 @@ export default function Header({dark, toggle}) {
       </nav>
       <div className="nav-actions">
         <a className="resume-small" href="/resume.pdf" download><Download size={14}/> Resume</a>
-        <button className="theme-toggle" onClick={toggle} aria-label="Toggle colour theme">
+        <button className="theme-toggle" onClick={toggle} aria-label="Toggle colour theme" aria-pressed={dark}>
           {dark ? <Sun size={17}/> : <Moon size={17}/>}
         </button>
       </div>
