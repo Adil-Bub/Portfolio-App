@@ -3,6 +3,7 @@ import {ArrowUpRight, Cloud, Database, Download, Workflow} from 'lucide-react';
 import ContactSection from '../components/ContactSection.jsx';
 import ProjectCard from '../components/ProjectCard.jsx';
 import projects from '../data/projects/index.js';
+import HighlightedText from '../components/HighlightedText.jsx';
 
 const ledePrefix = "Hello, I'm ";
 const ledeName = 'Adil';
@@ -81,8 +82,8 @@ function Hero() {
           <a className="button quiet" href="/resume.pdf" download><Download size={16}/> Download resume</a>
         </div>
         <div className="hero-meta">
-          <span>BASED IN INDIA</span><span className="meta-divider"/>
-          <span>4+ YEARS EXPERIENCE</span><span className="meta-divider"/>
+          <span><HighlightedText text="BASED IN INDIA"/></span><span className="meta-divider"/>
+          <span><HighlightedText text="4+ YEARS EXPERIENCE"/></span><span className="meta-divider"/>
           <span>SOFTWARE ENGINEERING</span>
         </div>
       </div>
@@ -109,7 +110,7 @@ function IntroStrip() {
     <section className="intro-strip">
       <div className="wrap intro-inner">
         <span className="strip-label">CURRENTLY</span>
-        <p>Senior Software Engineer <span className="intro-at">at</span> <span className="company-lockup"><img src="/wells-fargo-logo.png" alt="" className="company-logo"/><strong>Wells Fargo</strong></span></p>
+        <p><strong>Senior Software Engineer</strong> <span className="intro-at">at</span> <span className="company-lockup"><img src="/wells-fargo-logo.png" alt="" className="company-logo"/><strong>Wells Fargo</strong></span></p>
         <span className="strip-note">Building for scale, reliability & impact.</span>
       </div>
     </section>
@@ -142,10 +143,10 @@ function AboutSection() {
           <h2>Good engineering<br/>is <em>invisible</em><br/>when it works.</h2>
         </div>
         <div className="about-copy">
-          <p className="about-lede">I enjoy working on the systems people depend on — from backend services and integrations to tools that make everyday work better.</p>
-          <p>I'm a software engineer who enjoys understanding how things work beneath the surface, solving problems that aren't always straightforward, and turning complex requirements into reliable, practical solutions.</p>
-          <p>Over the years, I've worked across distributed systems, enterprise applications, cloud infrastructure and full-stack development. More recently, I've been exploring how AI and agentic systems can make software more capable and everyday workflows more intuitive.</p>
-          <p>I believe good engineering is as much about the decisions behind the code as the code itself. It's about building things that are dependable, thoughtfully designed and genuinely useful.</p>
+          <p className="about-lede"><strong>I enjoy working on the systems people depend on</strong> — from backend services and integrations to tools that make everyday work better.</p>
+          <p>I'm a software engineer who enjoys understanding how things work beneath the surface, solving problems that aren't always straightforward, and turning complex requirements into <strong>reliable, practical solutions.</strong></p>
+          <p>Over the years, I've worked across <strong>distributed systems</strong>, enterprise applications, <strong>cloud infrastructure</strong> and full-stack development. More recently, I've been exploring how <strong>AI and agentic systems</strong> can make software more capable and everyday workflows more intuitive.</p>
+          <p>I believe good engineering is as much about the decisions behind the code as the code itself. It's about building things that are <strong>dependable, thoughtfully designed and genuinely useful.</strong></p>
           <div className="eyebrow skill-label">WHAT I ENJOY WORKING ON</div>
           <div className="skill-cloud">
             <span>Backend Engineering</span>

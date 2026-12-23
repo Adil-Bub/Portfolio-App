@@ -2,6 +2,7 @@ import React, {useEffect} from 'react';
 import {ArrowDown, ArrowLeft, ArrowRight, ArrowUpRight, Zap} from 'lucide-react';
 import {Link, Navigate, useLocation, useParams} from 'react-router-dom';
 import projects from '../data/projects/index.js';
+import HighlightedText from '../components/HighlightedText.jsx';
 
 const projectSlugAliases = {
   'microservices-ecosystem': 'agentic-ai-customer-servicing',
@@ -27,7 +28,7 @@ function ProjectHero({project}) {
       <div>
         <div className="eyebrow">{project.type}</div>
         <h1>{project.title}</h1>
-        <p>{project.summary}</p>
+        <p><HighlightedText text={project.summary}/></p>
       </div>
     </div>
   );
@@ -93,15 +94,15 @@ function Subsection({content}) {
   return (
     <div className="case-subsection">
       <h3>{content.title}</h3>
-      {content.paragraphs?.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+      {content.paragraphs?.map(paragraph => <p key={paragraph}><HighlightedText text={paragraph}/></p>)}
       {content.bullets && (
-        <ul>{content.bullets.map(item => <li key={item}>{item}</li>)}</ul>
+        <ul>{content.bullets.map(item => <li key={item}><HighlightedText text={item}/></li>)}</ul>
       )}
       {content.metrics && <MetricCards metrics={content.metrics}/>}
       {content.callout && (
         <div className="case-callout">
           <span>{content.callout.label}</span>
-          <strong>{content.callout.text}</strong>
+          <strong><HighlightedText text={content.callout.text}/></strong>
         </div>
       )}
     </div>
@@ -123,24 +124,24 @@ function CaseStudy({project}) {
             <section id={section.id} key={section.id}>
               <div className="eyebrow">{section.eyebrow}</div>
               <h2>{section.title}</h2>
-              {section.paragraphs?.map(paragraph => <p key={paragraph}>{paragraph}</p>)}
+              {section.paragraphs?.map(paragraph => <p key={paragraph}><HighlightedText text={paragraph}/></p>)}
               {section.flow && <ArchitectureFlow steps={section.flow}/>}
               {section.agentNetwork && <AgentNetwork network={section.agentNetwork}/>}
               {section.bullets && (
-                <ul>{section.bullets.map(item => <li key={item}>{item}</li>)}</ul>
+                <ul>{section.bullets.map(item => <li key={item}><HighlightedText text={item}/></li>)}</ul>
               )}
               {section.metrics && <MetricCards metrics={section.metrics}/>}
               {section.callout && (
                 <div className="case-callout">
                   <span>{section.callout.label}</span>
-                  <strong>{section.callout.text}</strong>
+                  <strong><HighlightedText text={section.callout.text}/></strong>
                 </div>
               )}
               {section.subsections?.map(subsection => <Subsection key={subsection.title} content={subsection}/>)}
               {section.highlights && (
                 <div className="case-highlights">
                   <h3>{section.highlightsTitle || 'Engineering impact'}</h3>
-                  <ul>{section.highlights.map(item => <li key={item}>{item}</li>)}</ul>
+                  <ul>{section.highlights.map(item => <li key={item}><HighlightedText text={item}/></li>)}</ul>
                 </div>
               )}
               {section.stackGroups && (

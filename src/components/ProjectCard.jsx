@@ -1,6 +1,7 @@
 import React from 'react';
 import {ArrowUpRight} from 'lucide-react';
 import {Link} from 'react-router-dom';
+import HighlightedText from './HighlightedText.jsx';
 
 export default function ProjectCard({project}) {
   const Icon = project.icon;
@@ -24,7 +25,7 @@ export default function ProjectCard({project}) {
           <span className="placeholder-tag">{project.status}</span>
         </div>
         <h3>{project.title}</h3>
-        <p>{project.summary}</p>
+        <p><HighlightedText text={project.summary}/></p>
         <div className="tag-row">
           {project.tags.slice(0, 4).map(tag => <span key={tag}>{tag}</span>)}
         </div>
