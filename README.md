@@ -16,7 +16,7 @@ A minimal, responsive React + Vite portfolio with project detail pages and a per
 - Project data: one file per project in `src/data/projects/`. Register new projects in `src/data/projects/index.js`.
 - Shared UI: `src/components/`.
 - Visual styles are grouped by responsibility in `src/styles/`.
-- Replace `public/resume.pdf` with your actual resume PDF. Keep the filename `resume.pdf` so the download buttons work.
+- Replace `public/Adil_Resume.pdf` with your final resume PDF and keep the filename `Adil_Resume.pdf` so the download buttons work.
 - Each project slug creates a route at `/projects/<slug>`.
 
 ## Publish with GitHub + Netlify

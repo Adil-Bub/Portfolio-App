@@ -79,7 +79,7 @@ function Hero() {
         </p>
         <div className="hero-cta">
           <a className="button primary" href="#work">Explore my work <ArrowUpRight size={16}/></a>
-          <a className="button quiet" href="/resume.pdf" download><Download size={16}/> Download resume</a>
+          <a className="button quiet" href="/Adil_Resume.pdf" download><Download size={16}/> Download resume</a>
         </div>
         <div className="hero-meta">
           <span><HighlightedText text="BASED IN INDIA"/></span><span className="meta-divider"/>
